@@ -62,7 +62,7 @@ All services write to and read from the **same shared Neon PostgreSQL instance**
 
 ---
 
-## 🏗️ Spring Boot Backend · [mindcarex-backend](https://github.com/minorprojectcsd/mindcarex-backend)
+##  Spring Boot Backend · [mindcarex-backend](https://github.com/minorprojectcsd/mindcarex-backend)
 
 The backbone of the platform. Handles everything outside of AI analysis.
 
